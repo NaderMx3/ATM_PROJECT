@@ -14,7 +14,7 @@ void withdrawMoney(double &balance);
 void depositMoney(double &balance);
 void displayMenu();
 void exitProgram();
-
+S
 
 int main() {
 
@@ -98,31 +98,22 @@ int main() {
 
         switch (choice) {
             case 1:
-              divider();
                 checkBalance(balance);
                 break;
 
             case 2:
-                divider();
                 withdrawMoney(balance);
-
                 break;
 
             case 3:
-                divider();
-
                 depositMoney(balance);
-
                 break;
 
             case 4:
-              divider();
                 exitProgram();
-              divider();
                 break;
 
             default:
-              divider();
                 cout << "Invalid choice. Please try again." << endl;
         }
 
@@ -160,12 +151,10 @@ void withdrawMoney(double &balance) {
     } else if (withdrawAmount > balance) {
         cout << "Insufficient funds" << endl;
         checkBalance(balance);
-        divider();
     } else {
         balance -= withdrawAmount;
         cout << "You have withdrawn $" << fixed << setprecision(2) << withdrawAmount << endl;
         checkBalance(balance);
-        divider();
     }
 }
 
@@ -192,7 +181,6 @@ void depositMoney(double &balance) {
         balance += depositAmount;
         cout << "You have deposited $" << fixed << setprecision(2) << depositAmount << endl;
         checkBalance(balance);
-        divider();
     }
 }
 
